@@ -99,6 +99,9 @@ plugin=org.kde.plasma.clipboard
 immutability=1
 plugin=org.kde.plasma.devicenotifier
 
+[Containments][102][Applets][107][Applets][111][Configuration][General]
+popupOnNewDevice=false
+
 [Containments][102][Applets][107][Applets][112]
 immutability=1
 plugin=org.kde.plasma.manage-inputmethod
@@ -281,6 +284,9 @@ plugin=org.kde.plasma.clipboard
 [Containments][2][Applets][7][Applets][11]
 immutability=1
 plugin=org.kde.plasma.devicenotifier
+
+[Containments][2][Applets][7][Applets][11][Configuration][General]
+popupOnNewDevice=false
 
 [Containments][2][Applets][7][Applets][12]
 immutability=1
@@ -511,6 +517,9 @@ plugin=org.kde.plasma.clipboard
 [Containments][77][Applets][82][Applets][86]
 immutability=1
 plugin=org.kde.plasma.devicenotifier
+
+[Containments][77][Applets][82][Applets][86][Configuration][General]
+popupOnNewDevice=false
 
 [Containments][77][Applets][82][Applets][87]
 immutability=1
